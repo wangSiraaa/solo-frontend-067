@@ -1,0 +1,70 @@
+:root {
+  --ink: #1f2933;
+  --muted: #616e7c;
+  --line: #d6dae0;
+  --internal: #7a2e2e;
+  --bg: #f7f4f2;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+  color: var(--ink);
+  background: var(--bg);
+}
+
+.hero.internal {
+  padding: 28px 24px;
+  background: #fff;
+  border-bottom: 3px solid var(--internal);
+}
+
+.hero.internal h1 { margin: 0 0 8px; color: var(--internal); font-size: 24px; }
+
+.routes, .switches {
+  margin: 4px 0 0;
+  font-family: ui-monospace, Menlo, Consolas, monospace;
+  font-size: 12px;
+  color: var(--internal);
+}
+
+.approval-table {
+  width: calc(100% - 32px);
+  margin: 16px;
+  border-collapse: collapse;
+  background: #fff;
+  font-size: 13px;
+}
+
+.approval-table th,
+.approval-table td {
+  border: 1px solid var(--line);
+  padding: 8px 10px;
+  text-align: left;
+  vertical-align: top;
+}
+
+.approval-table th { background: #f0e9e7; color: var(--internal); }
+
+.approval-table .note {
+  font-family: ui-monospace, Menlo, Consolas, monospace;
+  font-size: 12px;
+}
+
+.approval-table button {
+  padding: 4px 10px;
+  border: 1px solid var(--internal);
+  background: #fff;
+  color: var(--internal);
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.internal-footer {
+  padding: 16px;
+  text-align: center;
+  color: var(--internal);
+  font-size: 12px;
+}

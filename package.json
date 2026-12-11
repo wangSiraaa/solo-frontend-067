@@ -1,0 +1,18 @@
+{
+  "name": "gov-open-catalog-dual-build",
+  "version": "1.0.0",
+  "private": true,
+  "description": "政务数据开放目录与开放数据集上架核准台：公众/内部双角色静态产物从干净源码现编现跑",
+  "scripts": {
+    "build": "node scripts/build/build.js",
+    "audit": "node scripts/build/audit.js",
+    "test": "node --expose-gc --test --test-concurrency=1 tests/",
+    "all": "node run-all.js",
+    "serve:public": "node scripts/serve.js public",
+    "serve:internal": "node scripts/serve.js internal"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "UNLICENSED"
+}

@@ -1,0 +1,8 @@
+# 编译输出一律不得交进仓：所有产物目录、临时构建目录全部忽略
+/dist/
+/dist-legacy/
+/dist-test/
+/.tmp-build/
+node_modules/
+*.log
+coverage/
